@@ -1,0 +1,12 @@
+# PROTEUS Passive BCI Campaign
+
+## Overview
+This BIDS dataset contains EEG recordings from 20 participants (157 recordings, 26.47 hours total).
+
+## Source & License
+- **Source**: [10.5281/zenodo.17484295](https://zenodo.org/records/17484295)
+- **Authors**: Cimarosto, Pietro
+- **License**: CC-BY-4.0
+
+## Ethics
+Ethics Committee of the University of Toulouse (CER), approval number 2023-749.

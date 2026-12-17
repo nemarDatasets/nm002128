@@ -1,0 +1,24 @@
+{
+   "participant_id": {
+      "Description": "Unique participant identifier"
+   },
+   "DES": {
+      "Description": "The participant rates how often you experience each ite as a score from 1 (never) to 5 (always)",
+      "Question": {
+         "1": "Dry eyes (frequently feeling dryness in the eyes)",
+         "2": "Eye strain (frequently feeling of pain or strain in the eyes)",
+         "3": "Irritation or burning",
+         "4": "Red eyes (without an apparent reason)",
+         "5": "Photophobia (sensitivity to bright lights)",
+         "6": "Halo (notice a ring of light surrounding objects)",
+         "7": "Blurred vision",
+         "8": "Feeling of foreign body in the eye (without an apparent reason)",
+         "9": "Irritation / prickling sensation",
+         "10": "Watery eyes (tears without an apparent reason",
+         "11": "Diplopia (seeing double)",
+         "12": "Headache (not related to injury ir migraine)",
+         "13": "Shoulder and/or neck pain (without an apparent reason)"
+      },
+      "Range": "0 (Never) to 5 (Always)"
+   }
+}

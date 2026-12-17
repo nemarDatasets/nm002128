@@ -1,0 +1,3 @@
+session_id	Date	Hour	VASF	ChalderFS	Environment
+ses-1	7/22/2024	13-15	4,4,5,5,5,4,4,5,4,6,4,4,2,3,7,4,7,7	3,3,3,4,3,2,3,3,4,3,2	Lab
+ses-2	7/23/2024	13-15	6,6,4,7,4,4,4,5,3,6,6,4,3,5,7,4,6,6	missing	Simulator

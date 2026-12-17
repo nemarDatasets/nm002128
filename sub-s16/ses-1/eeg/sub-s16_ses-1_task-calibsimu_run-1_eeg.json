@@ -1,0 +1,10 @@
+{
+  "TaskName": "calibsimu",
+  "SamplingFrequency": 500.0,
+  "EEGChannelCount": 32,
+  "RecordingDuration": 139.702,
+  "RecordingType": "continuous",
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "SoftwareFilters": "n/a"
+}

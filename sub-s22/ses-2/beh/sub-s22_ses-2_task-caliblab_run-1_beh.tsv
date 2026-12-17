@@ -1,0 +1,2 @@
+Run	KSS(before)	Flickers	NASA_Easy	NASA_Hard	ChalderFS	Workload_Order	Notes	Performance_Easy	Performance_Hard
+1	2	8,4,7	8,10,5,4,10,5	13,17,18,12,18,17	1,1,1,1,1,2,1,1,1,1,2	Hard,Easy,Supervision		3.507,0.773,1	5.5707,0.1612,0.8

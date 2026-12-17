@@ -1,0 +1,6 @@
+**/extradata/
+**/fsimu/
+extradata/
+fsimu/
+sub-*/ses-*/extradata/
+sub-*/ses-*/fsimu/

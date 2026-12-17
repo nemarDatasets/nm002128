@@ -1,0 +1,10 @@
+{
+  "TaskName": "caliblab",
+  "SamplingFrequency": 500.0,
+  "EEGChannelCount": 32,
+  "RecordingDuration": 173.744,
+  "RecordingType": "continuous",
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "SoftwareFilters": "n/a"
+}

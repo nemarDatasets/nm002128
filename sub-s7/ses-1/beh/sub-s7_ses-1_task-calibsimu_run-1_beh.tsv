@@ -1,0 +1,2 @@
+Run	KSS(before)	Flickers	NASA_Easy	NASA_Hard	ChalderFS	Workload_Order	Notes	Performance_Easy	Performance_Hard
+1	6	9,9,9	7,6,6,14,11,1		2,3,2,2,2,2,2,2,2,2,2	Hard,Easy,Supervision	"""xdf recordings missing simulator state stream. Performance cannot be computed"""		

@@ -1,0 +1,10 @@
+{
+  "TaskName": "matblab",
+  "SamplingFrequency": 500.0,
+  "EEGChannelCount": 32,
+  "RecordingDuration": 1089.678,
+  "RecordingType": "continuous",
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "SoftwareFilters": "n/a"
+}

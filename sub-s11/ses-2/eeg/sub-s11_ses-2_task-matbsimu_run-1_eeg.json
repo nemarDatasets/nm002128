@@ -1,0 +1,10 @@
+{
+  "TaskName": "matbsimu",
+  "SamplingFrequency": 500.0,
+  "EEGChannelCount": 32,
+  "RecordingDuration": 995.22,
+  "RecordingType": "continuous",
+  "PowerLineFrequency": 50,
+  "EEGReference": "unknown",
+  "SoftwareFilters": "n/a"
+}

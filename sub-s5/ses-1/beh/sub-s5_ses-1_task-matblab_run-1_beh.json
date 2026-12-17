@@ -1,0 +1,108 @@
+{
+   "Run": {
+      "Description": "Run (i.e., batch) number"
+   },
+   "Workload_Order": {
+      "Description": "Order of execution of the tree tasks of a run, i.e., 'Supervision', 'Easy' and 'Hard' "
+   },
+   "Notes": {
+      "Description": "Notes regarding the data collection process and/or the recordings."
+   },
+   "KSS": {
+      "Description": "Karolisnka Sleepyness Scale - The participant has to score each item regarding his/her level of sleepyness at the beginning of the run",
+      "Answer": {
+         "1": "Subject extremely alert",
+         "2": "Very alert",
+         "3": "Alert",
+         "4": "Fairly alert",
+         "5": "Neither alert or in sleep mode",
+         "6": "Few signs of sleepyness",
+         "7": "Sleepy, no effort to keep alert",
+         "8": "Sleepy, noticeable effort to keep alert",
+         "9": "Extremely sleepy, great effort to keep alert, fighting with sleepiness"
+      }
+   },
+   "Flickers": {
+      "Description": " Subjective evaluation of stimuli comfort - The participant has to score each item after the end of the run. The c-VEP flkickers are here referred as 'stimuli'",
+      "Question": {
+         "1": "Visual Comfort - Did you find the stimuli as visually fatiguing, neutral or comfortable?",
+         "2": "Mental Fatigue - Waht is your level of mental fatigue after the experiment?",
+         "3": "Distraction - Were the visual stimuli intrusive, neutral or discreet?"
+      },
+      "Answer": {
+         "1_range": "1 (Fatiguing) to 11 (Comfortable)",
+         "2_range": "1 (Fatigued) to 11 (Not fatigued)",
+         "3_range": "1 (Intrusive) to 11 (Discreet)"
+      }
+   },
+   "NASA_Easy": {
+      "Description": "NASA-TLX - Hart and Saveland's NASA Task Load Index (TLX) method assesses work load within a 21 gradations scale. The participant has to score each item after the run, referred to the 'Easy' task",
+      "Question": {
+         "1": "Mental Demand - How mentally demanding was the task?",
+         "2": "Physical Demand - How physically demanding was the task?",
+         "3": "Temporal Demand - How hurried or rushed was the pace of the task?",
+         "4": "Performance - How successful were you in accomplishing what you were asked to do?",
+         "5": "Effort - How hard did you have to work to accomplish your level of performance?",
+         "6": "Frustrtion - How insecure, discouraged, irritated, stressed and annoyed were you?"
+      },
+      "Answer": {
+         "1_range": "1 (Very Low) to 21 (Very High)",
+         "2_range": "1 (Very Low) to 21 (Very High)",
+         "3_range": "1 (Very Low) to 21 (Very High)",
+         "4_range": "1 (Perfect) to 21 (Failure)",
+         "5_range": "1 (Very Low) to 21 (Very High)",
+         "6_range": "1 (Very Low) to 21 (Very High)",
+         "7_range": "1 (Very Low) to 21 (Very High)"
+      }
+   },
+   "NASA_Hard": {
+      "Description": "NASA-TLX - Hart and Saveland's NASA Task Load Index (TLX) method assesses work load within a 21 gradations scale. The participant has to score each item after the run, referred to the 'Hard' task",
+      "Question": {
+         "1": "Mental Demand - How mentally demanding was the task?",
+         "2": "Physical Demand - How physically demanding was the task?",
+         "3": "Temporal Demand - How hurried or rushed was the pace of the task?",
+         "4": "Performance - How successful were you in accomplishing what you were asked to do?",
+         "5": "Effort - How hard did you have to work to accomplish your level of performance?",
+         "6": "Frustrtion - How insecure, discouraged, irritated, stressed and annoyed were you?"
+      },
+      "Answer": {
+         "1_range": "1 (Very Low) to 21 (Very High)",
+         "2_range": "1 (Very Low) to 21 (Very High)",
+         "3_range": "1 (Very Low) to 21 (Very High)",
+         "4_range": "1 (Perfect) to 21 (Failure)",
+         "5_range": "1 (Very Low) to 21 (Very High)",
+         "6_range": "1 (Very Low) to 21 (Very High)",
+         "7_range": "1 (Very Low) to 21 (Very High)"
+      }
+   },
+   "Performance_Easy": {
+      "Description": "Performance of the subject in the Easy task of the run, based on three indexes.",
+      "Mean Reaction Time": {
+         "Description": "Mean time passed between the occurrence of an event on the Monitoring subtask and the response of the subject with the correct key",
+         "Units": "Seconds"
+      },
+      "Tracking Accuracy": {
+         "Description": "If 'Lab' environment: Score in [0, 1] inversely proportional to the total RMSE between the Tracking subtask cursor position and the center of the subtask (goal position).If 'Simulator' score in [0, 1] proportional to the closeness of the altitude and heading trajectories to those of an ideal pilot during the task.",
+         "Range": "0 to 1"
+      },
+      "Communication Accuracy": {
+         "Description": "Number of correctly responded Communication subtask calls over the total calls.",
+         "Range": "0 to 1"
+      }
+   },
+   "Performance_Hard": {
+      "Description": "Performance of the subject in the Hard task of the run, based on three indexes.",
+      "Mean Reaction Time": {
+         "Description": "Mean time passed between the occurrence of an event on the Monitoring subtask and the response of the subject with the correct key",
+         "Units": "Seconds"
+      },
+      "Tracking Accuracy": {
+         "Description": "If 'Lab' environment: Score in [0, 1] inversely proportional to the total RMSE between the Tracking subtask cursor position and the center of the subtask (goal position).If 'Simulator' score in [0, 1] proportional to the closeness of the altitude and heading trajectories to those of an ideal pilot during the task.",
+         "Range": "0 to 1"
+      },
+      "Communication Accuracy": {
+         "Description": "Number of correctly responded Communication subtask calls over the total calls.",
+         "Range": "0 to 1"
+      }
+   }
+}
