@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Cimarosto, Pietro": {
+      "orcid": "0009-0001-2584-5742",
+      "affiliations": [
+        {
+          "name": "Institut Supérieur de l'Aéronautique et de l'Espace (ISAE-SUPAERO)",
+          "identifier": "https://ror.org/04gyj6s21",
+          "scheme": "ROR"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.17484295",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm002128",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm002128",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "PROTEUS Passive BCI Campaign",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "beh",
+    "eeg"
+  ],
+  "resource_type_specific": "Neuroimaging Dataset",
+  "sizes": [
+    "6.22 GB (314 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".set",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG recordings from 20 participants collected during the PROTEUS passive brain-computer interface (BCI) campaign, totaling 157 recordings and approximately 26.47 hours of data. The dataset is organized in BIDS format and was approved by the Ethics Committee of the University of Toulouse.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "passive BCI"
+    },
+    {
+      "term": "brain-computer interface"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    }
+  ],
+  "source_hash": "e4e5c5179ecd3a59cf674645735825d3b3a32d845d11a6cc8e09a0465b708a74"
+}

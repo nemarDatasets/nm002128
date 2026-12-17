@@ -4,3 +4,4 @@ extradata/
 fsimu/
 sub-*/ses-*/extradata/
 sub-*/ses-*/fsimu/
+.nemar/
