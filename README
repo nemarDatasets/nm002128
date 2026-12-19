@@ -17,3 +17,10 @@ The pinned PROTEUS source (10.5281/zenodo.17484295) describes 20 participants ac
 ## Recording Count and Formats
 
 This release contains **79 distinct EEG recordings**: **78** recordings are provided in both EEGLAB (`.set`/`.fdt`) and BrainVision (`.vhdr`/`.vmrk`/`.eeg`) formats, and **1** recording is provided in EEGLAB format only. Use the EEGLAB `.set` files for uniform coverage across all 79 recordings.
+
+## Task Label Key
+
+- `caliblab`: calibration task in the laboratory
+- `calibsimu`: calibration task in the simulator
+- `matblab`: MATB task in the laboratory
+- `matbsimu`: MATB task in the simulator
