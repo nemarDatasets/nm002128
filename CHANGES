@@ -2,3 +2,4 @@
   - Address NEMAR reviewer feedback in README.
   - Initial BIDS packaging and metadata completion from 10.5281/zenodo.17484295.
   - Clarified 79 distinct recordings (78 EEGLAB+BrainVision, 1 EEGLAB-only) in README.
+  - Replaced 157-recording figures IN-PLACE with 79 distinct recordings and clarified duration.
