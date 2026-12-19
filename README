@@ -10,3 +10,6 @@ This BIDS dataset contains EEG recordings from 20 participants (157 recordings, 
 
 ## Ethics
 Ethics Committee of the University of Toulouse (CER), approval number 2023-749.
+
+## Recording Scope
+The pinned PROTEUS source (10.5281/zenodo.17484295) describes 20 participants across two environments; this BIDS release contains the 157 EEG recordings retained across those 20 participants.
