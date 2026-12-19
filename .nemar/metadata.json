@@ -1,6 +1,10 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "PROTEUS Passive BCI Campaign",
+  "description": "EEG recordings from 20 participants collected in the PROTEUS passive brain-computer interface campaign, across two environments. The BIDS release contains 157 recordings totaling 26.47 hours. Data were recorded under approval from the University of Toulouse Ethics Committee.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Cimarosto, Pietro": {
       "orcid": "0009-0001-2584-5742",
@@ -13,6 +17,25 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "passive BCI"
+    },
+    {
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.17484295",
@@ -30,15 +53,12 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "PROTEUS Passive BCI Campaign",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "Neuroimaging Dataset",
   "modalities": [
     "beh",
     "eeg"
   ],
-  "resource_type_specific": "Neuroimaging Dataset",
   "sizes": [
     "6.22 GB (314 files)"
   ],
@@ -50,29 +70,8 @@
     ".set",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "description": "EEG recordings from 20 participants collected during the PROTEUS passive brain-computer interface (BCI) campaign, totaling 157 recordings and approximately 26.47 hours of data. The dataset is organized in BIDS format and was approved by the Ethics Committee of the University of Toulouse.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "passive BCI"
-    },
-    {
-      "term": "brain-computer interface"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "Brain-Computer Interfaces",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    }
-  ],
-  "source_hash": "e4e5c5179ecd3a59cf674645735825d3b3a32d845d11a6cc8e09a0465b708a74"
+  "source_hash": "13ab62b4afd22e920861df8605caa4bb73dfa371649602ce3f99e71ee89ddc5b"
 }
