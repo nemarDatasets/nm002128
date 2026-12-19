@@ -13,3 +13,7 @@ Ethics Committee of the University of Toulouse (CER), approval number 2023-749.
 
 ## Recording Scope
 The pinned PROTEUS source (10.5281/zenodo.17484295) describes 20 participants across two environments; this BIDS release contains the 157 EEG recordings retained across those 20 participants.
+
+## Recording Count and Formats
+
+This release contains **79 distinct EEG recordings**: **78** recordings are provided in both EEGLAB (`.set`/`.fdt`) and BrainVision (`.vhdr`/`.vmrk`/`.eeg`) formats, and **1** recording is provided in EEGLAB format only. Use the EEGLAB `.set` files for uniform coverage across all 79 recordings.
