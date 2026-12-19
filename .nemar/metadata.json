@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "EEG dataset from the PROTEUS passive brain-computer interface (BCI) campaign, comprising 79 distinct recordings from 20 participants across two environments, totaling about 26.5 hours. Data are organized in BIDS and provided in EEGLAB format (all recordings) and BrainVision format (78 recordings). The dataset is derived from a Zenodo deposit of the PROTEUS source data.",
+  "description": "This dataset contains EEG recordings from 20 participants collected in the PROTEUS passive brain-computer interface campaign. Recordings were made in two environments, a laboratory and a simulator, and cover calibration and MATB tasks. It comprises 79 distinct recordings (26.47 hours in total), provided in EEGLAB and BrainVision formats.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -19,19 +19,19 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "passive brain-computer interface"
     },
     {
-      "term": "BCI"
+      "term": "MATB"
     },
     {
-      "term": "PROTEUS"
+      "term": "mental workload"
+    },
+    {
+      "term": "flight simulator"
     }
   ],
   "related_identifiers": [
@@ -71,5 +71,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "aeb5f6ecedf547ddd04828f7159946ec4d5e71391bd43f9aba02aa130462e5b3"
+  "source_hash": "acaf8a97e0ce05bec40a327a5249e5aea54de485a1845669feb5b4b6cee116c3"
 }
