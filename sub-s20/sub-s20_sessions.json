@@ -3,7 +3,7 @@
     "Description": "Session number"
   },
   "Date": {
-    "Description": "Acquisition date of the session."
+    "Description": "Acquisition date of the session. Redacted to n/a in this release for de-identification."
   },
   "Hour": {
     "Description": "Time interval in which the session took place",

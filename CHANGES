@@ -1,3 +1,7 @@
-1.0.0 2026-12-20
+1.0.1	2026-12-20
+  - De-identification: the Date column of every sub-*/sub-*_sessions.tsv is set to n/a (40 values in 20 files); the matching sessions.json descriptions say so. All other session columns are unchanged.
+  - Added the LICENSE file (CC-BY-4.0) matching dataset_description.json.
+  - README rewritten to match the files on disk: 20 participants, 40 sessions, 79 EEG recordings as 157 BIDS EEG files (79 .set + 78 .vhdr), 32 channels, 500 Hz; session order is per session (sessions.tsv Environment); no .fdt files and no *_events.tsv files are in this release.
+1.0.0	2026-12-20
   - Initial BIDS release of the PROTEUS Passive BCI Campaign from 10.5281/zenodo.17484295.
   - Clarified 79 distinct EEG recordings (78 EEGLAB+BrainVision pairs and 1 EEGLAB-only) and task/session documentation.
