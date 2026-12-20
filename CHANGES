@@ -1,6 +1,3 @@
-1.0.0 2026-12-19
-  - Address NEMAR reviewer feedback in README.
-  - Initial BIDS packaging and metadata completion from 10.5281/zenodo.17484295.
-  - Clarified 79 distinct recordings (78 EEGLAB+BrainVision, 1 EEGLAB-only) in README.
-  - Replaced 157-recording figures IN-PLACE with 79 distinct recordings and clarified duration.
-  - Added task label key (caliblab, calibsimu, matblab, matbsimu) in README.
+1.0.0 2026-12-20
+  - Initial BIDS release of the PROTEUS Passive BCI Campaign from 10.5281/zenodo.17484295.
+  - Clarified 79 distinct EEG recordings (78 EEGLAB+BrainVision pairs and 1 EEGLAB-only) and task/session documentation.

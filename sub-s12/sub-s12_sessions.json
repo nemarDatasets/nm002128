@@ -1,150 +1,150 @@
 {
-   "session_id": {
-      "Description": "Session number"
-   },
-   "Date": {
-      "Description": "Date of the session"
-   },
-   "Hour": {
-      "Description": "Time interval in which the session took place",
-      "Answer": {
-         "9-11": "9am to 11am",
-         "13-15": "1pm to 3pm",
-         "16-18": "4pm to 6pm"
-      }
-   },
-   "VAS-F": {
-      "Description": "Visual Analog Scale to evaluate Fatigue Severity (VAS-F) - The participant has to score each item regarding his/her level of energy at the time of the experiment",
-      "Question": {
-         "1": "Tired",
-         "2": "Sleepy",
-         "3": "Drowsy",
-         "4": "Fatigued",
-         "5": "Worn out",
-         "6": "Energetic",
-         "7": "Active",
-         "8": "Vigorous",
-         "9": "Efficient",
-         "10": "Lively",
-         "11": "Bushed",
-         "12": "Exhausted",
-         "13": "Keeping my eyes open",
-         "14": "Moving my body",
-         "15": "Concentrating",
-         "16": "Carrying on a conversation",
-         "17": "I have desire to close my eyes",
-         "18": "I have desire to lie down"
+  "session_id": {
+    "Description": "Session number"
+  },
+  "Date": {
+    "Description": "Acquisition date of the session."
+  },
+  "Hour": {
+    "Description": "Time interval in which the session took place",
+    "Answer": {
+      "9-11": "9am to 11am",
+      "13-15": "1pm to 3pm",
+      "16-18": "4pm to 6pm"
+    }
+  },
+  "Chalder_FS": {
+    "Description": "Chalder fatigue scale - The participant has to answer each question considering the last month as time interval of reference",
+    "Question": {
+      "1": "Do you have problems with tiredness?",
+      "2": "Do you need to rest more?",
+      "3": "Do you feel sleepy or drowsy?",
+      "4": "Do you have problems starting things?",
+      "5": "Do you lack energy?",
+      "6": "Do you have less strength in your muscles?",
+      "7": "Do you feel weak?",
+      "8": "Do you have difficulties concentrating?",
+      "9": "Do you make slips of the tongue when speaking?",
+      "10": "Do you find it more difficult to find the right word?",
+      "11": "Do you have difficulties concentrating?"
+    },
+    "Answer": {
+      "1": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
       },
-      "Answer": {
-         "1_range": "0 (not at all) to 10 (extremely)",
-         "2_range": "0 (not at all) to 10 (extremely)",
-         "3_range": "0 (not at all) to 10 (extremely)",
-         "4_range": "0 (not at all) to 10 (extremely)",
-         "5_range": "0 (not at all) to 10 (extremely)",
-         "6_range": "0 (not at all) to 10 (extremely)",
-         "7_range": "0 (not at all) to 10 (extremely)",
-         "8_range": "0 (not at all) to 10 (extremely)",
-         "9_range": "0 (not at all) to 10 (extremely)",
-         "10_range": "0 (not at all) to 10 (extremely)",
-         "11_range": "0 (not at all) to 10 (extremely)",
-         "12_range": "0 (not at all) to 10 (extremely)",
-         "13_range3": "0 (no effort at all) to 10 (is a tremendous chore)",
-         "14_range": "0 (no effort at all) to 10 (is a tremendous chore)",
-         "15_range": "0 (no effort at all) to 10 (is a tremendous chore)",
-         "16_range": "0 (no effort at all) to 10 (is a tremendous chore)",
-         "17_range": "0 (not at all) to 10 (extremely)",
-         "18_range": "0 (not at all) to 10 (extremely)"
-      }
-   },
-   "Chalder_FS": {
-      "Description": "Chalder fatigue scale - The participant has to answer each question considering the last month as time interval of reference",
-      "Question": {
-         "1": "Do you have problems with tiredness?",
-         "2": "Do you need to rest more?",
-         "3": "Do you feel sleepy or drowsy?",
-         "4": "Do you have problems starting things?",
-         "5": "Do you lack energy?",
-         "6": "Do you have less strength in your muscles?",
-         "7": "Do you feel weak?",
-         "8": "Do you have difficulties concentrating?",
-         "9": "Do you make slips of the tongue when speaking?",
-         "10": "Do you find it more difficult to find the right word?",
-         "11": "Do you have difficulties concentrating?"
+      "2": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
       },
-      "Answer": {
-         "1": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "2": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "3": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "4": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "5": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "6": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "7": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "8": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "9": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "10": {
-            "1": "Less than usual",
-            "2": "No more than usual",
-            "3": "More than usual",
-            "4": "Much more than usual"
-         },
-         "11": {
-            "1": "Better than usual",
-            "2": "No worse than usual",
-            "3": "Worse than usual",
-            "4": "Much worse than usual"
-         }
+      "3": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "4": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "5": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "6": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "7": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "8": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "9": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "10": {
+        "1": "Less than usual",
+        "2": "No more than usual",
+        "3": "More than usual",
+        "4": "Much more than usual"
+      },
+      "11": {
+        "1": "Better than usual",
+        "2": "No worse than usual",
+        "3": "Worse than usual",
+        "4": "Much worse than usual"
       }
-   },
-   "Environment": {
-      "Description": "Experimental environment in which the session took place",
-      "Answer": {
-         "Lab": "Laboratory, i.e., experimental room in the Centre of Neuroergonomie of ISAE-SUPAERO",
-         "Simulator": "Simulator, i.e., PEGASE flight simulator (Airbus A300 cockpit) of ISAE-SUPAERO"
-      }
-   }
+    }
+  },
+  "Environment": {
+    "Description": "Experimental environment in which the session took place",
+    "Answer": {
+      "Lab": "Laboratory, i.e., experimental room in the Centre of Neuroergonomie of ISAE-SUPAERO",
+      "Simulator": "Simulator, i.e., PEGASE flight simulator (Airbus A300 cockpit) of ISAE-SUPAERO"
+    }
+  },
+  "VASF": {
+    "Description": "Visual Analog Scale to evaluate Fatigue Severity (VAS-F) - The participant has to score each item regarding his/her level of energy at the time of the experiment",
+    "Question": {
+      "1": "Tired",
+      "2": "Sleepy",
+      "3": "Drowsy",
+      "4": "Fatigued",
+      "5": "Worn out",
+      "6": "Energetic",
+      "7": "Active",
+      "8": "Vigorous",
+      "9": "Efficient",
+      "10": "Lively",
+      "11": "Bushed",
+      "12": "Exhausted",
+      "13": "Keeping my eyes open",
+      "14": "Moving my body",
+      "15": "Concentrating",
+      "16": "Carrying on a conversation",
+      "17": "I have desire to close my eyes",
+      "18": "I have desire to lie down"
+    },
+    "Answer": {
+      "1_range": "0 (not at all) to 10 (extremely)",
+      "2_range": "0 (not at all) to 10 (extremely)",
+      "3_range": "0 (not at all) to 10 (extremely)",
+      "4_range": "0 (not at all) to 10 (extremely)",
+      "5_range": "0 (not at all) to 10 (extremely)",
+      "6_range": "0 (not at all) to 10 (extremely)",
+      "7_range": "0 (not at all) to 10 (extremely)",
+      "8_range": "0 (not at all) to 10 (extremely)",
+      "9_range": "0 (not at all) to 10 (extremely)",
+      "10_range": "0 (not at all) to 10 (extremely)",
+      "11_range": "0 (not at all) to 10 (extremely)",
+      "12_range": "0 (not at all) to 10 (extremely)",
+      "13_range3": "0 (no effort at all) to 10 (is a tremendous chore)",
+      "14_range": "0 (no effort at all) to 10 (is a tremendous chore)",
+      "15_range": "0 (no effort at all) to 10 (is a tremendous chore)",
+      "16_range": "0 (no effort at all) to 10 (is a tremendous chore)",
+      "17_range": "0 (not at all) to 10 (extremely)",
+      "18_range": "0 (not at all) to 10 (extremely)"
+    }
+  }
 }

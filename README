@@ -1,7 +1,7 @@
 # PROTEUS Passive BCI Campaign
 
 ## Overview
-This BIDS dataset contains EEG recordings from 20 participants (79 distinct recordings (78 provided in both EEGLAB and BrainVision formats, 1 EEGLAB-only; duration is not double-counted across formats), 26.47 hours total).
+This BIDS dataset contains EEG recordings from 20 participants (79 distinct recordings: 78 provided in both EEGLAB and BrainVision formats, 1 EEGLAB-only; duration is not double-counted across formats; 26.47 hours total).
 
 ## Source & License
 - **Source**: [10.5281/zenodo.17484295](https://zenodo.org/records/17484295)
@@ -11,16 +11,17 @@ This BIDS dataset contains EEG recordings from 20 participants (79 distinct reco
 ## Ethics
 Ethics Committee of the University of Toulouse (CER), approval number 2023-749.
 
-## Recording Scope
-The pinned PROTEUS source (10.5281/zenodo.17484295) describes 20 participants across two environments; this BIDS release contains the 79 distinct recordings (157 total format-files across 78 EEGLAB+BrainVision pairs and 1 EEGLAB-only) EEG recordings retained across those 20 participants.
+## Environments, Tasks, and Procedure
+Each participant completed two experimental sessions: one in a controlled **laboratory** environment (`caliblab`, `matblab`) and one in a **flight simulator** environment (`calibsimu`, `matbsimu`). In each session, participants first performed a resting/calibration block (`caliblab` / `calibsimu`) followed by the Multi-Attribute Task Battery (`matblab` / `matbsimu`) under varying cognitive workload levels.
 
-## Recording Count and Formats
+## File Organization
+- `sub-s*/ses-*/eeg/`: 32-channel EEG recorded at 500 Hz.
+- `sub-s*/ses-*/beh/`: behavioural files containing task performance and workload metrics.
+- `sub-s*/sub-s*_sessions.tsv`: session metadata where `Date` is the acquisition date, alongside `VASF` and `ChalderFS` fatigue scores.
+- `phenotype/`: participant-level questionnaire/phenotype tables.
+- `derivatives/neuralreport/`: automated NeuralReport QC summary.
 
-This release contains **79 distinct EEG recordings**: **78** recordings are provided in both EEGLAB (`.set`/`.fdt`) and BrainVision (`.vhdr`/`.vmrk`/`.eeg`) formats, and **1** recording is provided in EEGLAB format only. Use the EEGLAB `.set` files for uniform coverage across all 79 recordings.
-
-## Task Label Key
-
-- `caliblab`: calibration task in the laboratory
-- `calibsimu`: calibration task in the simulator
-- `matblab`: MATB task in the laboratory
-- `matbsimu`: MATB task in the simulator
+## Recording Scope, Omissions, and Formats
+- This release contains **79 distinct EEG recordings**: **78** recordings are provided in both EEGLAB (`.set`/`.fdt`) and BrainVision (`.vhdr`/`.vmrk`/`.eeg`) formats, and **1** recording is provided in EEGLAB format only. The two formats are equivalent conversions of the same underlying EEG signals; use the EEGLAB `.set` files for uniform coverage across all 79 recordings.
+- `sub-s4` has no simulator MATB (`matbsimu`) recording because it was omitted/not available in the upstream Zenodo release.
+- There are no BIDS `*_events.tsv` tables; calibration and MATB task timing are defined by the separate task recordings (`caliblab`, `calibsimu`, `matblab`, `matbsimu`) and behavioural files.
