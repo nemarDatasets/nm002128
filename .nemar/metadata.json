@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "This dataset contains EEG recordings from 20 participants collected in the PROTEUS passive brain-computer interface campaign. Recordings were made in two environments, a laboratory and a simulator, and cover calibration and MATB tasks. It comprises 79 distinct recordings (26.47 hours in total), provided in EEGLAB and BrainVision formats.",
+  "description": "EEG dataset from 20 participants performing passive brain-computer interface tasks under varying cognitive workload, totaling 79 recordings (about 26.5 hours) of 32-channel EEG sampled at 500 Hz. Each participant completed two sessions, one in a controlled laboratory and one in a flight simulator. Each session contained a resting/calibration block followed by the Multi-Attribute Task Battery (MATB). Behavioural performance metrics, fatigue questionnaires, and an automated quality-control report are included.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -25,13 +25,16 @@
       "term": "passive brain-computer interface"
     },
     {
-      "term": "MATB"
+      "term": "cognitive workload"
     },
     {
-      "term": "mental workload"
+      "term": "Multi-Attribute Task Battery"
     },
     {
       "term": "flight simulator"
+    },
+    {
+      "term": "fatigue"
     }
   ],
   "related_identifiers": [
@@ -71,5 +74,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "acaf8a97e0ce05bec40a327a5249e5aea54de485a1845669feb5b4b6cee116c3"
+  "methods_description": "32-channel EEG was recorded at 500 Hz in two sessions per participant (laboratory and flight simulator). Each session began with a resting/calibration block, followed by the Multi-Attribute Task Battery at varying workload levels. Behavioural files, VAS-F and Chalder fatigue scores, and phenotype questionnaires were collected alongside. Data are provided in EEGLAB and BrainVision formats.",
+  "source_hash": "c97147d1f5d5fba064607ca47eb023719d62d08d2b3a621eba48df163bf54300"
 }
