@@ -13,7 +13,7 @@
       "16-18": "4pm to 6pm"
     }
   },
-  "Chalder_FS": {
+  "ChalderFS": {
     "Description": "Chalder fatigue scale - The participant has to answer each question considering the last month as time interval of reference",
     "Question": {
       "1": "Do you have problems with tiredness?",

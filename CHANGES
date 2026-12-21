@@ -1,3 +1,8 @@
+1.0.2	2026-12-21
+  - Corrected README total duration from 26.47 hours (double-counted across formats) to 13.39 hours across the 79 unique EEG recordings and explained why NeuralReport summary.json sums both formats (157 files / 26.47 hours).
+  - Corrected sub-s19/sub-s19_sessions.tsv Environment labels so ses-1 is Simulator (matching task-calibsimu/task-matbsimu) and ses-2 is Lab (matching task-caliblab/task-matblab), and documented this in README.
+  - Aligned JSON key spelling from Chalder_FS to ChalderFS across all 20 sub-*/sub-*_sessions.json sidecars to match the *_sessions.tsv ChalderFS column.
+  - Added a Format Equivalence and Which Format to Use section to README comparing the 79 complete EEGLAB .set files against the 78 paired BrainVision triplets and recommending the EEGLAB .set files as primary.
 1.0.1	2026-12-20
   - De-identification: the Date column of every sub-*/sub-*_sessions.tsv is set to n/a (40 values in 20 files); the matching sessions.json descriptions say so. All other session columns are unchanged.
   - Added the LICENSE file (CC-BY-4.0) matching dataset_description.json.
