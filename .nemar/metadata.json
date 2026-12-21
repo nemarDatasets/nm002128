@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "This dataset contains 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, collected for passive brain-computer interface research. Each participant completed one session in a laboratory and one in a flight simulator. Each session consisted of a resting/calibration block followed by the Multi-Attribute Task Battery under varying cognitive workload. Behavioural performance metrics, session-level fatigue questionnaires and a Dry Eye Symptom questionnaire are included, along with an automated quality-control report.",
-  "methods_description": "EEG was recorded with 32 channels at 500 Hz in two environments, a laboratory and a flight simulator. Each session began with a resting/calibration block and was followed by the Multi-Attribute Task Battery at varying workload levels. Recordings are provided in EEGLAB and BrainVision formats. Behavioural files hold task performance and workload metrics. Session-level VAS fatigue and Chalder fatigue scores and a Dry Eye Symptom questionnaire were also collected.",
+  "description": "This dataset provides 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, collected for passive brain-computer interface research. Each participant completed one laboratory session and one flight simulator session, each comprising a resting/calibration block followed by the Multi-Attribute Task Battery under varying cognitive workload. The data total 79 distinct recordings (about 13.4 hours) in EEGLAB and BrainVision formats, with behavioural performance, fatigue and dry eye questionnaires, and an automated quality-control report.",
+  "methods_description": "32-channel EEG was recorded at 500 Hz in two sessions per participant, one in a controlled laboratory and one in a flight simulator. Each session started with a resting/calibration block with c-VEP flicker events, followed by the Multi-Attribute Task Battery (MATB) at varying workload levels. Behavioural task metrics and questionnaires (VASF, Chalder Fatigue Scale, Dry Eye Symptom) were also collected.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -20,7 +20,10 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "passive brain-computer interface"
@@ -35,7 +38,10 @@
       "term": "flight simulator"
     },
     {
-      "term": "fatigue"
+      "term": "mental fatigue"
+    },
+    {
+      "term": "c-VEP"
     }
   ],
   "related_identifiers": [
@@ -75,5 +81,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "8fbbaedab3c277f1047a2969cc87ed33d8b3bc584adfa5b98ffbd95c64699fa2"
+  "source_hash": "293d9ba70a63d28f6efa4cb86409a12b9e62d0d4af21b489d5fda20e74ab03b0"
 }
