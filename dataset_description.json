@@ -2,7 +2,7 @@
   "Name": "PROTEUS Passive BCI Campaign",
   "BIDSVersion": "1.8.0",
   "DatasetType": "raw",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "License": "CC-BY-4.0",
   "Authors": [
     "Cimarosto, Pietro"

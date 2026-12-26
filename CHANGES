@@ -1,3 +1,6 @@
+1.0.5	2026-12-26
+	- Set ambiguous numeric value=6 to n/a on the single outlier row (onset 2.842 s, trial_type 3) in sub-s7 calibsimu_events.tsv so value=6 maps consistently to trial_type=2 across all 20 subjects.
+
 1.0.4	2026-12-26
 	- Added all 79 *_events.tsv/json tables and 40 *_electrodes.tsv/*_coordsystem.json files from upstream Zenodo 17484295.
 	- Added LiveAmp amplifier and Enobio cap device fields to all 79 *_eeg.json sidecars.
