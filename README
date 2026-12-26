@@ -43,3 +43,4 @@ Both numbers are reported transparently as given upstream; the upstream archive 
 - **Removed duplicate format**: The 78 paired BrainVision // copies were removed so that each recording appears once (79  recordings total).
 - **Omitted upstream auxiliary tables** (available at ): **79** eye-tracking tables (), **39** raw MATB task tables (), **18** flight-simulator telemetry tables (), and **18** flying-metrics tables () were omitted to keep this release focused on the core EEG/BIDS dataset and behavioural summary tables.
 - ** **: contains  only (upstream notes corrupted MATB XDF files for ).
+- `phenotype/des.tsv` and `phenotype/des.json`: participant-level Dry Eye Symptom (DES) questionnaire (`participant_id` and `DES` only; `sub-s16` and `sub-s20` contain 12 of 13 items as released).
