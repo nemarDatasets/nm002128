@@ -1,21 +1,21 @@
-participant_id
-sub-s10
-sub-s11
-sub-s12
-sub-s13
-sub-s15
-sub-s16
-sub-s17
-sub-s18
-sub-s19
-sub-s2
-sub-s20
-sub-s21
-sub-s22
-sub-s24
-sub-s25
-sub-s4
-sub-s5
-sub-s6
-sub-s7
-sub-s8
+participant_id	age	sex
+2	22.0	M
+4	27.0	F
+5	20.0	M
+6	22.0	F
+7	23.0	M
+8	40.0	M
+10	25.0	M
+11	21.0	F
+12	30.0	M
+13	24.0	M
+15	24.0	M
+16	24.0	M
+17	22.0	M
+18	22.0	M
+19	24.0	F
+20	25.0	M
+21	20.0	M
+22	26.0	F
+24	21.0	M
+25	22.0	F

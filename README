@@ -1,44 +1,45 @@
 # PROTEUS Passive BCI Campaign
 
 ## Overview
-This BIDS dataset contains 32-channel EEG recordings sampled at 500 Hz from **20 participants** and **40 sessions** (two per participant). It holds **79 distinct EEG recordings** totaling **13.39 hours** (48,206 s across the 79 unique `*_eeg.json` `RecordingDuration` values, counting each recording once rather than twice across formats). On disk these 79 recordings are represented by **157 BIDS EEG entries**: 79 EEGLAB `.set` files and 78 paired BrainVision `.vhdr`/`.vmrk`/`.eeg` triplets (`sub-s19` `ses-2` `matblab` exists as `.set` only). Note that `derivatives/neuralreport/summary.json` reports `n_recordings = 157` and `recording_hours = 26.47` because that automated QC summary totals both file formats separately (double-counting the 78 paired recordings).
+This BIDS dataset contains 32-channel EEG recordings sampled at 500 Hz from **20 participants** and **40 sessions** (two per participant), totaling **79 distinct EEG recordings** (**13.39 hours** / 48,206 s across the 79 unique   values). All 79 recordings are stored in a **single primary format: EEGLAB ** (with embedded data, montage, and c-VEP event structures; the 78 duplicate BrainVision // copies were removed so BIDS tools count 79 recordings instead of 157).
 
 ## Source & License
-- **Source**: [10.5281/zenodo.17484295](https://zenodo.org/records/17484295)
+- **Source**: [10.5281/zenodo.17484295](https://zenodo.org/records/17484295) (version 1)
 - **Authors**: Cimarosto, Pietro
-- **License**: CC-BY-4.0 (see `LICENSE`)
+- **License**: CC-BY-4.0 (see )
 
 ## Ethics
-The depositor gave this approval: Ethics Committee of the University of Toulouse (CER), approval number 2023-749.
+The Zenodo depositor states: Ethics Committee of the University of Toulouse (CER), approval number .
 
-The paper that cites the source Zenodo record ("Near-invisible c-VEP-based passive BCI for mental workload monitoring", *Journal of Neural Engineering*, doi:10.1088/1741-2552/ae4ff6) gives a different number, 2024_834:
+The associated paper ("Near-invisible c-VEP-based passive BCI for mental workload monitoring", *Journal of Neural Engineering*, doi:10.1088/1741-2552/ae4ff6) cites a different approval number, :
 
 > Written informed consent was obtained from all participants prior to the study. The experimental protocol adhered to the Declaration of Helsinki and was approved by the ethics committee of University of Toulouse number 2024_834.
 
-Both numbers are listed as given. The difference has not been resolved.
+Both numbers are reported transparently as given upstream; the upstream archive does not clarify whether  and  refer to separate amendments or a typographical discrepancy.
 
-## Environments, Tasks, and Procedure
-Each participant completed two experimental sessions: one in a controlled **laboratory** environment (`caliblab`, `matblab`) and one in a **flight simulator** environment (`calibsimu`, `matbsimu`). The order of the two sessions differs between participants, so `ses-1` is not always the laboratory session; the `Environment` column of each `sub-*_sessions.tsv` gives the environment of each session.
-- **Correction for `sub-s19`**: The EEG filenames, sidecars, and behavioural task tables (`*_beh.tsv`) establish that `ses-1` is the **Simulator** session (`task-calibsimu`, `task-matbsimu`) and `ses-2` is the **Lab** session (`task-caliblab`, `task-matblab`). The original upstream `sub-s19_sessions.tsv` had `Lab` and `Simulator` reversed in the `Environment` column; `sub-s19_sessions.tsv` is corrected in this release (`ses-1` = `Simulator`, `ses-2` = `Lab`). Note that `sub-s19_sessions.tsv` `ChalderFS` scores also differ from the `ChalderFS` column in `sub-s19`'s `*_beh.tsv` files (unlike the other 19 subjects) and are preserved as released.
+## Acquisition Hardware & Environments
+- **Device**:  amplifier (: , : ) with  32-channel cap (extended 10/20 layout; exact per-session electrode positions are provided in the 40  and 40  files).
+- **Environments & Tasks**: Each participant completed one **laboratory** session (, ) and one **flight simulator** session (, ). The order differs across participants; the  column of each  specifies which session is which.
+  - **Correction for **:  is the **Simulator** session (, ) and  is the **Lab** session (, ). Upstream  had  and  reversed and is corrected here.   values also differ from   and are preserved as released.
 
-In each session, participants first performed a resting/calibration block (`caliblab` / `calibsimu`) followed by the Multi-Attribute Task Battery (`matblab` / `matbsimu`) under varying cognitive workload levels.
-
-## Format Equivalence and Which Format to Use
-- **Relationship between EEGLAB and BrainVision copies**: For 78 of the 79 runs, the EEGLAB `.set` file and the BrainVision `.vhdr`/`.vmrk`/`.eeg` triplet represent paired copies of the same 32-channel, 500 Hz recording (sharing the same BIDS `*_eeg.json` and `*_channels.tsv` sidecars, with each `.eeg` binary matching `RecordingDuration * 500 * 32 * 4` float32 bytes). However, coverage and container contents differ: the EEGLAB `.set` files constitute the complete primary upstream Zenodo release (all **79/79** runs, embedding channel montage and c-VEP event structures with no separate `.fdt` files), whereas the BrainVision triplets cover **78/79** runs (`sub-s19` `ses-2` `matblab` has no BrainVision copy) and store markers in `.vmrk` files.
-- **Which format to use**: **Use the EEGLAB `.set` files** as the primary EEG data for complete 79-recording coverage and upstream montage/event structures. Use the BrainVision `.vhdr`/`.vmrk`/`.eeg` copies only if your workflow specifically requires BrainVision format across the 78 available runs.
+## Participants (Whole-Group Summary)
+ includes **, , and  only** (n = 20). To prevent re-identification in a 20-person cohort, individual-level education, laterality, video-game, and flight-experience columns were omitted from  and are summarized here at the **whole-group level only**:
+- **Laterality**: 19 right-handed (), 1 left-handed ().
+- **Education**: 1 , 10 , 8 , 1 .
+- **Flight experience**: 5 at level , 10 at level , 5 at level .
+- **Video-game questionnaire**: Q1 (: 5, : 6, : 2, : 1, : 6); Q2 (: 13, : 3, : 3, : 1); Q3 (: 5, : 15); Q4 (: 14, : 6).
 
 ## File Organization
-- `sub-s*/ses-*/eeg/`: EEG recordings (32 channels, 500 Hz) as 79 EEGLAB `.set` files and 78 BrainVision `.vhdr` / `.vmrk` / `.eeg` triplets, with `_channels.tsv` and `_eeg.json` sidecars.
-- `sub-s*/ses-*/beh/`: behavioural files (`_beh.tsv` and `_beh.json`) containing task performance and workload metrics, one row per run.
-- `sub-s*/sub-s*_sessions.tsv` and `sub-s*_sessions.json`: one row per session with `session_id`, `Date`, `Hour`, `VASF`, `ChalderFS`, and `Environment` (spelling aligned to `ChalderFS` across all 20 TSV/JSON pairs). The `Date` column is **redacted to `n/a`** in this release for de-identification.
-- `phenotype/des.tsv` and `phenotype/des.json`: participant-level Dry Eye Symptom (DES) questionnaire, one row per participant with 13 item scores (the item list is in `des.json`).
-- `derivatives/neuralreport/`: automated NeuralReport quality-control summary (`README.md`, `dataset_description.json`, `summary.json`, `report.html`).
-- `LICENSE`: the CC-BY-4.0 licence text.
+- : 79 EEGLAB  recordings (32 ch, 500 Hz), 79  sidecars (with / device fields), 79  tables, **79  /  event tables**, and **40  /  files** (one pair per session).
+- : behavioural files ( / ), one row per run.
+-  and : session metadata ( redacted to ).
+-  and : , ,  (20 participants).
+-  and : Dry Eye Symptom (DES) questionnaire ( and  contain 12 of 13 items as released).
+- : automated NeuralReport quality-control summary.
+- : CC-BY-4.0 licence text.
 
 ## Recording Scope and Omissions
-- This release contains **79 distinct EEG recordings** (13.39 hours): **79** EEGLAB `.set` files and **78** BrainVision `.vhdr`/`.vmrk`/`.eeg` triplets. The single `.set`-only recording is `sub-s19` `ses-2` `matblab`.
-- No `.fdt` companion files are included in this release; the `.set` files embed their EEG data directly.
-- `sub-s4` has no simulator MATB (`matbsimu`) recording: `sub-s4` `ses-2` contains `calibsimu` only. The `calibsimu` behavioural file notes that the MATB XDF files were corrupted, so performance could not be computed.
-- No BIDS `*_events.tsv` tables are included. The BrainVision `.vmrk` marker files are included for the 78 BrainVision recordings, and frame-level c-VEP flicker event structures are embedded in the `.set` files. Calibration and MATB task timing are otherwise defined by the task names (`caliblab`, `calibsimu`, `matblab`, `matbsimu`) and the behavioural files.
-- Some `_beh.tsv` files have free-text `Notes` (for example, channel artefacts or a simulator state stream that is missing from the source recording). These are kept as recorded.
-- In `phenotype/des.tsv`, the rows for `sub-s16` and `sub-s20` contain 12 item scores rather than 13.
+- **Included (79/79 unique EEG recordings)**: All 79 EEGLAB  files, 79 events tables + sidecars, 40 electrode position + coordsystem files, / device fields, and /.
+- **Removed duplicate format**: The 78 paired BrainVision // copies were removed so that each recording appears once (79  recordings total).
+- **Omitted upstream auxiliary tables** (available at ): **79** eye-tracking tables (), **39** raw MATB task tables (), **18** flight-simulator telemetry tables (), and **18** flying-metrics tables () were omitted to keep this release focused on the core EEG/BIDS dataset and behavioural summary tables.
+- ** **: contains  only (upstream notes corrupted MATB XDF files for ).

@@ -1,5 +1,18 @@
 {
   "participant_id": {
     "Description": "Unique participant identifier"
+  },
+  "age": {
+    "Description": "Age of the participant at the time of testing",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex of the participant",
+    "Levels": {
+      "M": "male",
+      "F": "female",
+      "m": "male",
+      "f": "female"
+    }
   }
 }

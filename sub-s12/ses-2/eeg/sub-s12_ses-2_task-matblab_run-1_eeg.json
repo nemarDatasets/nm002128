@@ -4,7 +4,11 @@
   "EEGChannelCount": 32,
   "RecordingDuration": 982.612,
   "RecordingType": "continuous",
-  "PowerLineFrequency": 50,
-  "EEGReference": "unknown",
-  "SoftwareFilters": "n/a"
+  "PowerLineFrequency": 50.0,
+  "EEGReference": "Cz",
+  "SoftwareFilters": "n/a",
+  "Manufacturer": "LiveAmp",
+  "CapManufacturer": "Enobio",
+  "CapManufacturersModelName": "n/a",
+  "EEGPlacementScheme": "based on the extended 10/20 system"
 }
