@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "This dataset contains 32-channel, 500 Hz EEG recordings from 20 participants across 40 sessions, collected for a passive brain-computer interface (BCI) campaign. Each participant completed one laboratory session and one flight simulator session, each with a resting/calibration block followed by the Multi-Attribute Task Battery under varying cognitive workload. Behavioural performance metrics, session-level fatigue scores, a Dry Eye Symptom questionnaire and an automated quality-control report are included. EEG is provided in EEGLAB and BrainVision formats.",
-  "methods_description": "32-channel EEG was recorded at 500 Hz in two sessions per participant, one in a laboratory and one in a flight simulator. Each session consisted of a resting/calibration block followed by the Multi-Attribute Task Battery (MATB) under varying workload levels. Behavioural task performance, VASF and ChalderFS fatigue scores, and a Dry Eye Symptom questionnaire were also collected.",
+  "description": "A BIDS dataset of 32-channel EEG recorded at 500 Hz from 20 participants across 40 sessions, collected to support passive brain-computer interface research on mental workload. Each participant completed one laboratory session and one flight-simulator session. Each session had a resting/calibration block followed by the Multi-Attribute Task Battery under varying cognitive workload levels. The release provides EEGLAB and BrainVision copies of the recordings, behavioural performance tables, session-level fatigue questionnaires, and a Dry Eye Symptom phenotype table.",
+  "methods_description": "32-channel EEG was recorded at 500 Hz in two sessions per participant, one in a laboratory and one in a flight simulator. Each session began with a calibration block, followed by the Multi-Attribute Task Battery at varying workload levels. Frame-level c-VEP flicker events are embedded in the EEGLAB files. Behavioural data, VAS fatigue and Chalder fatigue scores, and Dry Eye Symptom questionnaires were also collected.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,7 +26,10 @@
       "term": "passive brain-computer interface"
     },
     {
-      "term": "cognitive workload"
+      "term": "mental workload"
+    },
+    {
+      "term": "c-VEP"
     },
     {
       "term": "Multi-Attribute Task Battery"
@@ -35,7 +38,9 @@
       "term": "flight simulator"
     },
     {
-      "term": "mental fatigue"
+      "term": "Brain-Computer Interfaces",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -52,6 +57,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm002128",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1088/1741-2552/ae4ff6",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -75,5 +85,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "66cd7cb8716c12420683b62bad1efad9fe499d2340fd5359d7b7daa7028d57e8"
+  "source_hash": "a18e52089d6ef450cbb03666dd8b2b618fba42b31ac43d84bd53ed02d36b7a91"
 }
