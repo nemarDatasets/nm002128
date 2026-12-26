@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "This dataset contains 32-channel EEG recordings (500 Hz) from 20 participants across 40 sessions, one in a laboratory and one in a flight simulator environment. Participants completed c-VEP calibration blocks and Multi-Attribute Task Battery (MATB) blocks under varying cognitive workload levels. The data support research on near-invisible c-VEP-based passive brain-computer interfaces for mental workload monitoring. Behavioral summaries, electrode positions, and questionnaire data are included.",
-  "methods_description": "EEG was recorded with a LiveAmp amplifier and an Enobio 32-channel cap (extended 10/20 layout, Cz reference, 500 Hz, 50 Hz power line frequency). Each participant completed a laboratory session and a flight simulator session. Each session had c-VEP calibration blocks and MATB workload blocks. Recordings are stored in EEGLAB .set format with paired behavioral tables.",
+  "description": "This dataset contains 32-channel EEG recordings (500 Hz) from 20 participants across 40 sessions, collected in a laboratory and a flight simulator environment. It supports research on near-invisible c-VEP-based passive brain-computer interfaces for mental workload monitoring. Each session includes c-VEP calibration blocks and Multi-Attribute Task Battery (MATB) blocks at varying workload levels, with paired behavioral tables and questionnaire data.",
+  "methods_description": "EEG was recorded with a LiveAmp amplifier and an Enobio 32-channel cap (extended 10/20 layout, Cz reference, 50 Hz line frequency) at 500 Hz. Each participant completed a laboratory session and a flight simulator session, each with c-VEP calibration and MATB workload blocks. Data are stored as EEGLAB .set files with c-VEP event markers and behavioral summary tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -32,10 +32,10 @@
       "term": "mental workload"
     },
     {
-      "term": "flight simulator"
+      "term": "Multi-Attribute Task Battery"
     },
     {
-      "term": "Multi-Attribute Task Battery"
+      "term": "flight simulator"
     },
     {
       "term": "Brain-Computer Interfaces",
@@ -82,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "fa7f92728aa38c1d7f1fa395c36386663b2a818e81e7d551262dc5e73be799f5"
+  "source_hash": "c10d875d1f503b4f645f0a0c56a9f2fb431732f5fbeeb22cdb01de6709a81eb3"
 }
