@@ -32,7 +32,7 @@ Both numbers (`2023-749` in the Zenodo depositor metadata and `2024_834` in the 
 - **Laterality**: 19 right-handed (`D`), 1 left-handed (`L`).
 - **Education**: 1 `Bac`, 10 `Bac+3`, 8 `Bac+5`, 1 `Bac+8`.
 - **Flight experience**: 5 at level `0.0`, 10 at level `1.0`, 5 at level `2.0`.
-- **Video-game questionnaire**: Q1 (`0`: 5, `1-10`: 6, `11-30`: 2, `31-60`: 1, `60+`: 6); Q2 (`0`: 13, `0-30`: 3, `30-60`: 3, `1-2`: 1); Q3 (`Y`: 5, `N`: 15); Q4 (`Y`: 14, `N`: 6).
+- **Video-game questionnaire**: Q1 (`0`: 5, `1-10`: 6, `11-30`: 2, `31-60`: 1, `60+`: 6); Q2 (`0`: 12, `0-30`: 3, `30-60`: 3, `1-2`: 2); Q3 (`Y`: 5, `N`: 15); Q4 (`Y`: 14, `N`: 6).
 
 ## File Organization
 - `sub-s*/ses-*/eeg/`: 79 EEGLAB `.set` recordings (32 ch, 500 Hz), 79 `*_eeg.json` sidecars (with `LiveAmp`/`Enobio` device fields), 79 `*_channels.tsv` tables, 79 `*_events.tsv` / `*_events.json` event tables, and 40 `*_electrodes.tsv` / `*_coordsystem.json` files (one pair per session).
