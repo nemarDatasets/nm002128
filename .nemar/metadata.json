@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "A BIDS dataset of 32-channel EEG recorded at 500 Hz from 20 participants across 40 sessions, collected to support passive brain-computer interface research on mental workload. Each participant completed one laboratory session and one flight-simulator session. Each session had a resting/calibration block followed by the Multi-Attribute Task Battery under varying cognitive workload levels. The release provides EEGLAB and BrainVision copies of the recordings, behavioural performance tables, session-level fatigue questionnaires, and a Dry Eye Symptom phenotype table.",
-  "methods_description": "32-channel EEG was recorded at 500 Hz in two sessions per participant, one in a laboratory and one in a flight simulator. Each session began with a calibration block, followed by the Multi-Attribute Task Battery at varying workload levels. Frame-level c-VEP flicker events are embedded in the EEGLAB files. Behavioural data, VAS fatigue and Chalder fatigue scores, and Dry Eye Symptom questionnaires were also collected.",
+  "description": "This dataset contains 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, totaling 79 recordings (about 13.4 hours). Each participant completed one laboratory session and one flight simulator session, with code-modulated visual evoked potential (c-VEP) events embedded for passive brain-computer interface research on mental workload monitoring. Behavioural summaries and a dry eye symptom questionnaire are included.",
+  "methods_description": "EEG was recorded at 500 Hz with a 32-channel cap in an extended 10/20 layout. Each participant completed two sessions, one in a laboratory and one in a flight simulator, with c-VEP stimulation events. Per-session electrode positions are provided. Recordings are stored in EEGLAB format.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -26,13 +26,10 @@
       "term": "passive brain-computer interface"
     },
     {
-      "term": "mental workload"
-    },
-    {
       "term": "c-VEP"
     },
     {
-      "term": "Multi-Attribute Task Battery"
+      "term": "mental workload"
     },
     {
       "term": "flight simulator"
@@ -75,15 +72,12 @@
     "6.22 GB (314 files)"
   ],
   "formats": [
-    ".eeg",
     ".html",
     ".json",
     ".md",
     ".set",
     ".tsv",
-    ".vhdr",
-    ".vmrk",
     ".yml"
   ],
-  "source_hash": "a18e52089d6ef450cbb03666dd8b2b618fba42b31ac43d84bd53ed02d36b7a91"
+  "source_hash": "4f637c828c75ab40a86f3f71a2de5683fe85f2386873174a6f8e821b1df6714f"
 }
