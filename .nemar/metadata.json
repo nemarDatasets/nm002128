@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "This dataset contains 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, totaling 79 recordings (about 13.4 hours). Each participant completed one laboratory session and one flight simulator session, with code-modulated visual evoked potential (c-VEP) events and paired behavioral files. It supports research on near-invisible c-VEP-based passive brain-computer interfaces for mental workload monitoring.",
-  "methods_description": "32-channel EEG was recorded at 500 Hz using an extended 10/20 cap. Each of 20 participants completed one laboratory session and one flight simulator session, with c-VEP stimulation events, behavioral summary tables, and a Dry Eye Symptom questionnaire. Data are stored in EEGLAB format with per-session electrode positions.",
+  "description": "This dataset contains 32-channel EEG recordings (500 Hz) from 20 participants across 40 sessions, one in a laboratory and one in a flight simulator environment. Participants completed c-VEP calibration blocks and Multi-Attribute Task Battery (MATB) blocks under varying cognitive workload levels. The data support research on near-invisible c-VEP-based passive brain-computer interfaces for mental workload monitoring. Behavioral summaries, electrode positions, and questionnaire data are included.",
+  "methods_description": "EEG was recorded with a LiveAmp amplifier and an Enobio 32-channel cap (extended 10/20 layout, Cz reference, 500 Hz, 50 Hz power line frequency). Each participant completed a laboratory session and a flight simulator session. Each session had c-VEP calibration blocks and MATB workload blocks. Recordings are stored in EEGLAB .set format with paired behavioral tables.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -23,10 +23,10 @@
       "term": "EEG"
     },
     {
-      "term": "passive brain-computer interface"
+      "term": "c-VEP"
     },
     {
-      "term": "c-VEP"
+      "term": "passive brain-computer interface"
     },
     {
       "term": "mental workload"
@@ -35,14 +35,12 @@
       "term": "flight simulator"
     },
     {
+      "term": "Multi-Attribute Task Battery"
+    },
+    {
       "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
       "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
-    },
-    {
-      "term": "Evoked Potentials, Visual",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
   "related_identifiers": [
@@ -84,5 +82,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "7add43a501deefe0f3277a39c3142120cfcec4459abfee833591cdc3e96784b9"
+  "source_hash": "fa7f92728aa38c1d7f1fa395c36386663b2a818e81e7d551262dc5e73be799f5"
 }
