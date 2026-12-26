@@ -9,13 +9,13 @@ This BIDS dataset contains 32-channel EEG recordings sampled at 500 Hz from **20
 - **License**: CC-BY-4.0 (see )
 
 ## Ethics
-The Zenodo depositor states: Ethics Committee of the University of Toulouse (CER), approval number .
+The Zenodo depositor states: Ethics Committee of the University of Toulouse (CER), approval number `2023-749`.
 
-The associated paper ("Near-invisible c-VEP-based passive BCI for mental workload monitoring", *Journal of Neural Engineering*, doi:10.1088/1741-2552/ae4ff6) cites a different approval number, :
+The associated paper ("Near-invisible c-VEP-based passive BCI for mental workload monitoring", *Journal of Neural Engineering*, doi:10.1088/1741-2552/ae4ff6) cites approval number `2024_834`:
 
 > Written informed consent was obtained from all participants prior to the study. The experimental protocol adhered to the Declaration of Helsinki and was approved by the ethics committee of University of Toulouse number 2024_834.
 
-Both numbers are reported transparently as given upstream; the upstream archive does not clarify whether  and  refer to separate amendments or a typographical discrepancy.
+Both numbers (`2023-749` in the Zenodo depositor metadata and `2024_834` in the published paper) are preserved transparently here because the upstream archive does not clarify whether they reflect separate amendments or a typographical discrepancy.
 
 ## Acquisition Hardware & Environments
 - **Device**:  amplifier (: , : ) with  32-channel cap (extended 10/20 layout; exact per-session electrode positions are provided in the 40  and 40  files).
