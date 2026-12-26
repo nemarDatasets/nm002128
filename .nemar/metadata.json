@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "A BIDS-formatted EEG dataset from a passive brain-computer interface campaign, with 32-channel recordings at 500 Hz from 20 participants over 40 sessions (79 recordings, about 13.4 hours). Each participant completed one laboratory session and one flight simulator session. The recordings use code-modulated visual evoked potential (c-VEP) stimulation for mental workload monitoring, and the dataset includes behavioural summaries and a Dry Eye Symptom questionnaire.",
-  "methods_description": "32-channel EEG was recorded at 500 Hz using an extended 10/20 cap. Each of the 20 participants completed two sessions, one in a laboratory setting and one in a flight simulator, with c-VEP event structures embedded in the EEGLAB files. Behavioural data and a Dry Eye Symptom questionnaire were also collected.",
+  "description": "This dataset contains 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, for a total of 79 recordings (about 13.4 hours). Each participant completed one laboratory session and one flight simulator session while c-VEP stimulation was used for passive brain-computer interface mental workload monitoring. Behavioral tables, electrode positions, and a Dry Eye Symptom questionnaire are included in BIDS format.",
+  "methods_description": "EEG was recorded at 500 Hz with a 32-channel cap in an extended 10/20 layout. Each participant completed one laboratory session and one flight simulator session, and c-VEP events were embedded in EEGLAB-format files. Behavioral summary tables were recorded alongside the EEG.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,9 +35,9 @@
       "term": "flight simulator"
     },
     {
-      "term": "Electroencephalography",
+      "term": "Brain-Computer Interfaces",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "41cc82ec7dd49df296bc74ccddd05398b1491e0efd00b6dae9082f3e840b9356"
+  "source_hash": "1b477ff2e8a74f39d2aa17dc5ed2be7c49eb9a730935745197ec35cc82dd1969"
 }
