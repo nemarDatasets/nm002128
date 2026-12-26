@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "PROTEUS Passive BCI Campaign",
-  "description": "This dataset contains 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, for a total of 79 recordings (about 13.4 hours). Each participant completed one laboratory session and one flight simulator session while c-VEP stimulation was used for passive brain-computer interface mental workload monitoring. Behavioral tables, electrode positions, and a Dry Eye Symptom questionnaire are included in BIDS format.",
-  "methods_description": "EEG was recorded at 500 Hz with a 32-channel cap in an extended 10/20 layout. Each participant completed one laboratory session and one flight simulator session, and c-VEP events were embedded in EEGLAB-format files. Behavioral summary tables were recorded alongside the EEG.",
+  "description": "This dataset contains 32-channel EEG recordings sampled at 500 Hz from 20 participants across 40 sessions, totaling 79 recordings (about 13.4 hours). Each participant completed one laboratory session and one flight simulator session, with code-modulated visual evoked potential (c-VEP) events and paired behavioral tables. It supports research on near-invisible c-VEP-based passive brain-computer interfaces for mental workload monitoring.",
+  "methods_description": "EEG was recorded with a 32-channel cap (extended 10/20 layout) at 500 Hz. Each participant completed a laboratory session and a flight simulator session, in an order that differs across participants. The recordings include c-VEP event structures, per-session electrode positions, and behavioral summary tables. The Dry Eye Symptom questionnaire was also administered.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -35,9 +35,9 @@
       "term": "flight simulator"
     },
     {
-      "term": "Brain-Computer Interfaces",
+      "term": "Evoked Potentials, Visual",
       "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D062207"
+      "value_uri": "http://id.nlm.nih.gov/mesh/D005074"
     }
   ],
   "related_identifiers": [
@@ -79,5 +79,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "1b477ff2e8a74f39d2aa17dc5ed2be7c49eb9a730935745197ec35cc82dd1969"
+  "source_hash": "34ed42420f2debd7f2996b835e37bd6aa19820f7696fa30536330ac0a340c2b9"
 }
